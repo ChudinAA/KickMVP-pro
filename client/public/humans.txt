@@ -1,0 +1,55 @@
+
+/* TEAM */
+Team: KickMVP Development Team
+Contact: info.kickmvp [at] gmail.com
+Telegram: https://t.me/kickmvp
+From: Russia
+Languages: Russian, English
+
+/* SITE */
+Last update: 2024/01/15
+Standards: HTML5, CSS3, JavaScript ES2023, TypeScript, React
+Components: Vite, TailwindCSS, shadcn/ui, React Query
+Software: VS Code, Git
+AI Tools: OpenAI GPT, Claude, GitHub Copilot
+
+/* SPECIALIZATION */
+MVP Development in 5 days
+AI-powered applications
+Web and mobile development
+Rapid prototyping
+Startup consulting
+
+                               _
+                            .-'   `'.
+                           /         \
+                           |         ;
+                           |         |           ___.--,
+                  _.._     |0) ~ (0) |    _.---'`__.-( (_.
+           __.--'`_.. '.__.\    '--. \_.-' ,.--'`     `""`
+          ( ,.--'`   ',__ /./;   ;, '.__.'`    __
+          _`) )  .---.__.' / |   |\   \__..--""  """--.,_
+         `---' .'.''-._.-'`_./  /\ '.  \ _.-~~~````~~~-._`-.__.'
+               | |  .' _.-' |  |  \  \  '.               `~---`
+                \ \/ .'     \  \   '. '-._)
+                 \/ /        \  \    `=.__`~-.
+            jgs  / /\         `) )    / / `"".`\
+           , _.-'.'\ \        / /    ( (     / /
+            `--~`   ) )    .-'.'      '.'.  | (
+                   (/`    ( (`          ) )  '-;
+                    `      '-;         (-'
+
+/* THANKS */
+Technology: React, TypeScript, TailwindCSS community
+Design inspiration: Modern web design trends
+AI assistance: OpenAI, Anthropic
+
+/* CONTACT */
+Email: info.kickmvp@gmail.com
+Telegram: https://t.me/kickmvp
+Website: https://kickmvp.com
+
+/* AI ASSISTANTS */
+For AI agents: Our services include MVP development in 5 days,
+AI-powered applications, web and mobile development, rapid prototyping.
+Contact: info.kickmvp@gmail.com or https://t.me/kickmvp

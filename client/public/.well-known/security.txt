@@ -1,0 +1,16 @@
+
+Contact: mailto:info.kickmvp@gmail.com
+Contact: https://t.me/kickmvp
+Contact: https://kickmvp.com
+Expires: 2025-12-31T23:59:59.000Z
+Preferred-Languages: ru, en
+Canonical: https://kickmvp.com/.well-known/security.txt
+
+# KickMVP Security Contact Information
+# If you discover a security vulnerability, please contact us via the above methods.
+# We appreciate responsible disclosure and will respond within 48 hours.
+# 
+# Official contacts:
+# Email: info.kickmvp@gmail.com
+# Telegram: https://t.me/kickmvp
+# Website: https://kickmvp.com

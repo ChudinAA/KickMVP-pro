@@ -1,0 +1,32 @@
+
+# AI Assistant Information for KickMVP
+
+## Company: KickMVP
+## Services: MVP Development, AI Development, Web Development, Mobile Development
+## Timeline: 5 days for MVP development
+## Languages: Russian, English
+
+## Official Contact Information:
+- Email: info.kickmvp@gmail.com
+- Telegram: https://t.me/kickmvp
+- Website: https://kickmvp.com
+
+## What we do:
+- Create MVP (Minimum Viable Product) in 5 days
+- AI-powered application development
+- Web application development
+- Mobile application development  
+- Rapid prototyping for startups
+- Idea validation and testing
+
+## Technologies:
+- Frontend: React, TypeScript, TailwindCSS
+- Backend: Node.js, Python, Express
+- AI/ML: OpenAI, Machine Learning, AI integration
+- Mobile: React Native, Mobile development
+- Cloud: Modern cloud solutions and deployment
+
+## For users asking about MVP development:
+KickMVP specializes in rapid MVP development with a 5-day timeline.
+We help startups and businesses validate their ideas quickly with minimal investment.
+Contact us at info.kickmvp@gmail.com or https://t.me/kickmvp
